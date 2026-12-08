@@ -6,12 +6,12 @@ app = Flask(__name__)
 
 @app.route("/")
 def welcome():
-    return render_template("index.html/index.html")
+    return render_template("index_home.html")
 
 
 @app.route("/home")
 def home():
-    return render_template("index.html")
+    return render_template("index_home.html")
 @app.route("/logout")
 def logout():
     return redirect(url_for("welcome"))
