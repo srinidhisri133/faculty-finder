@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Available Faculty - TechSync</title>
+</head>
+<body>
+    <h1>Available Faculty</h1>
+
+    <p>Selected Day Order: {{ day_order }}</p>
+    <p>Selected Hour: {{ hour }}</p>
+
+    {% if faculty %}
+        {% for person in faculty %}
+            <div>
+                <h3>{{ person.name }}</h3>
+                <p>{{ person.department }}</p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No faculty available for this hour.</p>
+    {% endif %}
+
+    <a href="/">Search Again</a>
+</body>
+</html>
